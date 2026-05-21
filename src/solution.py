@@ -1,2 +1,2 @@
-# Edulab lab smoke — passing submission (matches seed autograder)
-print("Stability check passed")
+# Edulab lab smoke — intentional fail (wrong stdout)
+print("wrong output")
