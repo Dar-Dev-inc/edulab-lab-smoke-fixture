@@ -1,2 +1,3 @@
-# Edulab lab smoke — intentional fail (wrong stdout)
-print("wrong output")
+# Edulab lab smoke — intentional fail (syntax error)
+def broken(
+print("never runs")
